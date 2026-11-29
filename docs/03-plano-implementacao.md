@@ -36,6 +36,15 @@
 | Rejeição pelo auditor | rejeitados ÷ propostos, por agente | < 15 % |
 | Rastreabilidade | alterações com id de achado ÷ alterações totais | 100 % |
 
+## 3.3-A Lições operacionais do piloto (28–29 de Novembro de 2026)
+
+- **Limite de utilização:** um livro de cerca de 37 000 palavras revisto numa só sessão esgotou duas vezes o limite de 5 horas da conta. Para obras longas, a revisão divide-se por sessões (uma ou duas partes de cada vez), cada agente grava os achados à medida que trabalha e os agentes interrompidos são retomados, em vez de relançados.
+- **Substituições globais:** todas as substituições em lote verificam o contexto antes de aplicar. Num caso, a renomeação C0–C5 → N0–N5 corrompeu 5 códigos de um URL (`%C3`), e o erro só foi detectado na revisão seguinte. Há três regras:
+  - os padrões excluem URLs e referências;
+  - cada lote conta as ocorrências por contexto antes de as aplicar;
+  - as alterações de formatação (itálico) comparam a formatação carácter a carácter antes e depois.
+- **Decisões já tomadas:** os agentes recebem um `CONTEXTO.md` com as decisões do autor, e o auditor rejeita os achados que as reabram.
+
 ## 3.4 Matriz de riscos
 
 | Risco | Prob. | Impacto | Mitigação |
